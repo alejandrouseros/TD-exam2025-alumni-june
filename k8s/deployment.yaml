@@ -1,30 +1,30 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: 
+  name: flask-deployment
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: 
+      app: flask
   template:
     metadata:
       labels:
-        app: 
+        app: flask
     spec:
       containers:
       - name: exam2025
-        image: gcr.io/xxxxxx/exam2025:latest
+        image: gcr.io/imat-td-2026-202307631/exam2025:latest
         imagePullPolicy: Always
         ports:
-        - containerPort: 
+        - containerPort: 5000
         env:
           - name: GCP_BUCKET_NAME
             value: "REPLACE_BUCKET_NAME"
         livenessProbe:
           periodSeconds: 1
           httpGet:
-            path: /probe
-            port: 
+            path: /
+            port: 5000
 
 
