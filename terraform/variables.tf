@@ -19,7 +19,7 @@ variable "gcp-region" {
 variable "gcp-zone" {
   description = "GCP zone"
   type        = string
-  default     = "europe-west4a"
+  default     = "europe-west4-a"
 }
 variable "gcp-cluster-name" {
   description = "Cluster name"
