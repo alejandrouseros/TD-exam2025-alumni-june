@@ -20,7 +20,7 @@ spec:
         - containerPort: 5000
         env:
           - name: GCP_BUCKET_NAME
-            value: "REPLACE_BUCKET_NAME"
+            value: "GCP_BUCKET_NAME"
         livenessProbe:
           periodSeconds: 1
           httpGet:
