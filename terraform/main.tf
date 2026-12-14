@@ -1,6 +1,6 @@
 resource "google_container_cluster" "primary" {
   name     = var.gcp-project
-  location = var.gcp-project-zone
+  location = var.gcp-zone
 
   remove_default_node_pool = true
   initial_node_count       = 1
